@@ -139,3 +139,13 @@ Label encoding of genre, country and rating imposes an artificial order; one-hot
 Only the primary genre and country are used as model features; multi-hot encoding of all genres could add signal.
 Two-thirds of titles are unrated, so rating-based conclusions apply only to the rated subset.
 Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (regression), joining credits.csv to analyse whether specific directors/actors are linked to higher ratings, and an interactive Power BI / Tableau dashboard.
+
+## Quote of the Day
+
+<!-- QUOTE:START -->
+> "It takes half your life before you discover life is a do-it-yourself project."
+>
+> — Napoleon Hill
+
+_Updated 2026-12-11_
+<!-- QUOTE:END -->
