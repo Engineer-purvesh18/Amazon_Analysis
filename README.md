@@ -143,9 +143,9 @@ Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (r
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Where ever you are, you are one with the clouds and one with the sun and the stars you see. You are one with everything."
+> "Don't concern yourself with the money. Be of service. Build. Work. Dream. Create."
 >
-> — Shunryu Suzuki
+> — Earl Nightingale
 
-_Updated 2026-12-12_
+_Updated 2026-12-13_
 <!-- QUOTE:END -->
