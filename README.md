@@ -143,9 +143,9 @@ Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (r
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Don't concern yourself with the money. Be of service. Build. Work. Dream. Create."
+> "We can see through others only when we can see through ourselves."
 >
-> — Earl Nightingale
+> — Bruce Lee
 
-_Updated 2026-12-13_
+_Updated 2026-12-14_
 <!-- QUOTE:END -->
