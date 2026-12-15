@@ -143,9 +143,9 @@ Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (r
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "We can see through others only when we can see through ourselves."
+> "Dreams are the royal road to the unconscious."
 >
-> — Bruce Lee
+> — Sigmund Freud
 
-_Updated 2026-12-14_
+_Updated 2026-12-15_
 <!-- QUOTE:END -->
