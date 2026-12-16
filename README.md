@@ -143,9 +143,9 @@ Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (r
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "Dreams are the royal road to the unconscious."
+> "When it comes to mastering a skill, time is the magic ingredient."
 >
-> — Sigmund Freud
+> — Robert Greene
 
-_Updated 2026-12-15_
+_Updated 2026-12-16_
 <!-- QUOTE:END -->
