@@ -143,9 +143,9 @@ Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (r
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "When it comes to mastering a skill, time is the magic ingredient."
+> "Magic is believing in yourself, if you can do that, you can make anything happen."
 >
-> — Robert Greene
+> — Johann Wolfgang von Goethe
 
-_Updated 2026-12-16_
+_Updated 2026-12-17_
 <!-- QUOTE:END -->
