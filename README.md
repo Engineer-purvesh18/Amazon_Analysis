@@ -143,9 +143,9 @@ Next steps: cross-validation and hyperparameter tuning, predicting IMDb score (r
 ## Quote of the Day
 
 <!-- QUOTE:START -->
-> "It is the greatest of all mistakes to do nothing because you can only do little; do something."
+> "Nourish the mind like you would your body. The mind cannot survive on junk food."
 >
-> — Sydney Smith
+> — Brian Tracy
 
-_Updated 2026-12-21_
+_Updated 2026-12-22_
 <!-- QUOTE:END -->
